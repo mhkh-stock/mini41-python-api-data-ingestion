@@ -1,0 +1,5 @@
+Mini #41 run log (SAMPLE) - one line per ingestion run
+========================================================================
+run 1 [full] Run 1 - full load: served=133 inserted=120 updated=0 unchanged=5 quarantined=8 attempts=10 retries=4 since=None watermark=2026-01-10T09:00:00Z status=success
+run 2 [incremental] Run 2 - incremental: served=33 inserted=15 updated=10 unchanged=3 quarantined=5 attempts=4 retries=2 since=2026-01-10T09:00:00Z watermark=2026-02-03T08:00:00Z status=success
+run 3 [replay] Run 3 - replay (idempotency): served=33 inserted=0 updated=0 unchanged=28 quarantined=5 attempts=2 retries=0 since=2026-01-10T09:00:00Z watermark=2026-02-03T08:00:00Z status=success

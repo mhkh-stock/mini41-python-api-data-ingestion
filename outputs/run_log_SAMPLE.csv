@@ -1,0 +1,4 @@
+run_id,run_label,mode,since_watermark,new_watermark,records_served,inserted,updated,unchanged,quarantined,http_attempts,retries,status
+1,Run 1 - full load,full,,2026-01-10T09:00:00Z,133,120,0,5,8,10,4,success
+2,Run 2 - incremental,incremental,2026-01-10T09:00:00Z,2026-02-03T08:00:00Z,33,15,10,3,5,4,2,success
+3,Run 3 - replay (idempotency),replay,2026-01-10T09:00:00Z,2026-02-03T08:00:00Z,33,0,0,28,5,2,0,success

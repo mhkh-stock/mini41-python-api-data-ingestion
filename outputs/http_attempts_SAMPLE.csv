@@ -1,0 +1,17 @@
+run_label,cursor,attempt,status,wait_s,note
+Run 1 - full load,0,1,200,0.0,ok
+Run 1 - full load,25,1,429,1.0,429 Retry-After=1
+Run 1 - full load,25,2,200,0.0,ok
+Run 1 - full load,50,1,500,0.0691,HTTP 500 backoff
+Run 1 - full load,50,2,500,0.1115,HTTP 500 backoff
+Run 1 - full load,50,3,200,0.0,ok
+Run 1 - full load,75,1,malformed_json,0.0583,Expecting property name enclosed in double quotes: line 1 co
+Run 1 - full load,75,2,200,0.0,ok
+Run 1 - full load,100,1,200,0.0,ok
+Run 1 - full load,125,1,200,0.0,ok
+Run 2 - incremental,0,1,429,1.0,429 Retry-After=1
+Run 2 - incremental,0,2,200,0.0,ok
+Run 2 - incremental,25,1,503,0.082,HTTP 503 backoff
+Run 2 - incremental,25,2,200,0.0,ok
+Run 3 - replay (idempotency),0,1,200,0.0,ok
+Run 3 - replay (idempotency),25,1,200,0.0,ok
